@@ -24,7 +24,7 @@ A collection of plugins for kubectl integration (for Kubectl versions >= 1.12.0)
 
 ## Install on Linux/Mac
 ```bash
-git clone https://github.com/jordanwilson230/kubectl-plugins.git
+git clone https://github.com/exxocism/kubectl-plugins.git
 cd kubectl-plugins
 ./install-plugins.sh
 source ~/.zprofile
